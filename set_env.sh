@@ -1,0 +1,8 @@
+#!/bin/bash
+echo "https://otwfhzagwhzxlzkpkipd.supabase.co" | npx vercel env add NEXT_PUBLIC_SUPABASE_URL production
+echo "https://otwfhzagwhzxlzkpkipd.supabase.co" | npx vercel env add NEXT_PUBLIC_SUPABASE_URL preview
+echo "https://otwfhzagwhzxlzkpkipd.supabase.co" | npx vercel env add NEXT_PUBLIC_SUPABASE_URL development
+
+echo "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im90d2ZoemFnd2h6eGx6a3BraXBkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODU1MjEzMTIsImV4cCI6MjEwMTA5NzMxMn0.bpp85oqmiXoqkgEhEucADwNNHx0QpLLe9THl6VAJdcw" | npx vercel env add NEXT_PUBLIC_SUPABASE_ANON_KEY production
+echo "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im90d2ZoemFnd2h6eGx6a3BraXBkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODU1MjEzMTIsImV4cCI6MjEwMTA5NzMxMn0.bpp85oqmiXoqkgEhEucADwNNHx0QpLLe9THl6VAJdcw" | npx vercel env add NEXT_PUBLIC_SUPABASE_ANON_KEY preview
+echo "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im90d2ZoemFnd2h6eGx6a3BraXBkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODU1MjEzMTIsImV4cCI6MjEwMTA5NzMxMn0.bpp85oqmiXoqkgEhEucADwNNHx0QpLLe9THl6VAJdcw" | npx vercel env add NEXT_PUBLIC_SUPABASE_ANON_KEY development
